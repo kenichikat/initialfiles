@@ -28,10 +28,6 @@ brew "autoconf"
 brew "aws-vault"
 # Official Amazon AWS command-line interface
 brew "awscli"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3", link: true
-# Microsoft Azure CLI 2.0
-brew "azure-cli"
 # Bash Automated Testing System
 brew "bats-core"
 # Tool to obtain certs from Let's Encrypt and autoenable HTTPS
@@ -86,6 +82,8 @@ brew "nmap"
 brew "ollama"
 # Open source suite of directory software
 brew "openldap"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3", link: true
 # Package compiler and linker metadata toolkit
 brew "pkgconf"
 # Show ps output as a tree

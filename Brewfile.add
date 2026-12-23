@@ -4,8 +4,6 @@ brew "apache-spark"
 brew "aws-vault"
 # Official Amazon AWS command-line interface
 brew "awscli"
-# Microsoft Azure CLI 2.0
-brew "azure-cli"
 # GitHub command-line tool
 brew "gh"
 # Port scanning utility for large networks
