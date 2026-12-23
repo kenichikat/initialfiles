@@ -16,6 +16,8 @@ brew "qemu"
 cask "claude-code"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
+# Replacement for Docker Desktop
+cask "orbstack"
 vscode "anthropic.claude-code"
 vscode "bierner.markdown-mermaid"
 vscode "docker.docker"

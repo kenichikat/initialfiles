@@ -13,7 +13,7 @@ FILES := \
 	vscode/settings.json \
 	vscode/keybindings.json \
 	vscode/snippets
-BLOCKFORMULA := apache-spark nmap claude-code qemu aws-sam-cli awscli azure-cli gcloud-cli aws-vault ollama gh
+BLOCKFORMULA := apache-spark nmap claude-code qemu aws-sam-cli awscli gcloud-cli aws-vault ollama gh orbstack
 LOCAL_SAMPLE_FILES := \
 	home/.gitconfig.local \
 	home/.zshrc.local
